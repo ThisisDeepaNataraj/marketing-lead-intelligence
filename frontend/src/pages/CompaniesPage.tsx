@@ -64,7 +64,7 @@ export const CompaniesPage: React.FC = () => {
               >
                 <div className="flex items-start justify-between gap-2">
                   <div className="font-semibold text-slate-900 dark:text-white">{c.name}</div>
-                  <StatusBadge value={c.graph_sync_status} />
+                  <StatusBadge value={c.graph_sync_status === 'FAILED' ? 'GRAPH_SYNC_OFF' : c.graph_sync_status} />
                 </div>
                 <div className="mt-1 text-xs text-slate-500 dark:text-slate-400">
                   {c.industry || 'Industry unspecified'} · {c.location || 'Location unspecified'}
