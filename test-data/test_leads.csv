@@ -1,0 +1,13 @@
+name,email,company,location,industry,source,campaign,status,date
+Aarav Sharma,aarav@techwave-test.example,TechWave Solutions,Chennai,SaaS,LinkedIn,Q1 Cloud Push,QUALIFIED,2026-01-10
+Meera Nair,meera@finpulse-test.example,FinPulse Pvt. Ltd.,Bengaluru,FinTech,Google Ads,Q1 Cloud Push,QUALIFIED,2026-01-15
+Aarav Sharma,aarav@techwave-test.example,TechWave Solutions,Chennai,SaaS,LinkedIn,Q1 Cloud Push,NEW,2026-01-18
+Rohan Verma,rohan@medcare-test.example,MedCare Systems,Mumbai,Healthcare,Webinar,Spring Demo Drive,CONTACTED,2026-01-22
+Diya Menon,,TechWave Solutions,Chennai,SaaS,Referral,Spring Demo Drive,NEW,2026-02-02
+Kabir Patel,kabir@retailgrid-test.example,RetailGrid Corp.,,Retail,Meta Ads,Q1 Cloud Push,UNQUALIFIED,2026-02-08
+Meera Nair,meera@finpulse-test.example,FinPulse Pvt. Ltd.,Bengaluru,FinTech,Google Ads,Q1 Cloud Push,NEW,2026-02-11
+Ananya Rao,ananya@edspark-test.example,EdSpark Learning,Hyderabad,EdTech,LinkedIn,Spring Demo Drive,QUALIFIED,2026-02-14
+Vikram Iyer,vikram@cloudnest-test.example,CloudNest Inc.,Chennai,SaaS,LinkedIn,Q1 Cloud Push,CONVERTED,2026-02-20
+Sneha Joshi,sneha@finpulse-test.example,FinPulse Pvt. Ltd.,Bengaluru,FinTech,Webinar,Spring Demo Drive,CONTACTED,2026-03-01
+Karthik Raj,karthik@logitrack-test.example,LogiTrack Logistics,Pune,Logistics,Referral,Q1 Cloud Push,QUALIFIED,2026-03-05
+Neha Kapoor,neha@medcare-test.example,MedCare Systems,Mumbai,Healthcare,Meta Ads,Spring Demo Drive,NEW,2026-03-10
