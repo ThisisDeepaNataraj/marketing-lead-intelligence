@@ -32,3 +32,8 @@ frontend/coverage/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local-only files
+PROJECT_GUIDE.md
+TEST_REPORT.md
+frontend/package.json.backup
