@@ -1,0 +1,13 @@
+name,email,company,location,industry,source,campaign,status,date
+Rahul Menon,rahul@brightpath.example,BrightPath Tech,Chennai,SaaS,LinkedIn,Spring Launch,Qualified,2026-03-02
+Sana Iqbal,sana@greenleaf.example,GreenLeaf Foods,Mumbai,Retail,Google Ads,Spring Launch,New,2026-03-05
+Vijay Anand,vijay@swiftpay.example,SwiftPay,Bengaluru,FinTech,Webinar,Q2 Webinar Push,Contacted,2026-03-09
+Lakshmi Priya,lakshmi@healwell.example,HealWell Clinics,Hyderabad,Healthcare,Referral,Q2 Webinar Push,Converted,2026-03-12
+Imran Sheikh,imran@logiq.example,LogiQ Movers,Pune,Logistics,Meta Ads,Spring Launch,Qualified,2026-03-15
+Rahul Menon,rahul@brightpath.example,BrightPath Tech,Chennai,SaaS,LinkedIn,Spring Launch,Qualified,2026-03-02
+Nisha Verma,nisha@learnloop.example,LearnLoop,Chennai,EdTech,Webinar,Q2 Webinar Push,New,2026-03-20
+Arjun Das,arjun@cloudbay.example,CloudBay,Bengaluru,SaaS,Google Ads,Spring Launch,Contacted,2026-03-22
+Arjun Das,arjun.das@stackly.example,Stackly,Mumbai,SaaS,Referral,Q2 Webinar Push,New,2026-03-25
+Tara Joseph,,RetailNest,,Retail,Meta Ads,Spring Launch,Unqualified,2026-03-28
+Meena Rao,meena@healwell.example,HealWell Clinics,Hyderabad,Healthcare,LinkedIn,Q2 Webinar Push,Qualified,2026-04-01
+Dev Malhotra,dev@swiftpay.example,SwiftPay,Bengaluru,FinTech,Referral,Spring Launch,Contacted,2026-04-03
